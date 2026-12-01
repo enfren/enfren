@@ -17,6 +17,7 @@ I build fast real-time systems in C++, model with Python, and ship creative fron
 | [river-of-life](https://github.com/enfren/river-of-life) | Vertical-scroll roguelike, Canvas | [Play](https://enfren.github.io/river-of-life/) |
 | [space-dodger-js](https://github.com/enfren/space-dodger-js) | 2D dodge + shoot, Canvas | [Play](https://enfren.github.io/space-dodger-js/) |
 | [tetris-js](https://github.com/enfren/tetris-js) | Classic Tetris, Canvas | [Play](https://enfren.github.io/tetris-js/) |
+| [frogger](https://github.com/enfren/frogger) | Classic Frogger, Canvas | [Play](https://enfren.github.io/frogger/) | 
 
 ## Currently Building
 
