@@ -10,6 +10,12 @@ I build fast real-time systems in C++, model with Python, and ship creative fron
 | [financial-graphs](https://github.com/enfren/financial-graphs) | Animated compounding + live tickers, Canvas | [View](https://enfren.github.io/financial-graphs/) |
 | [RetroCalc82](https://github.com/enfren/RetroCalc82) | Retro HP-82 calculator | [Interact](https://enfren.github.io/RetroCalc82/) |
 
+## 🔭 Science Playground   
+
+| Repo | What it is | Demo |
+| --- | --- | --- |
+| [solar-system-observatory](https://github.com/enfren/solar-system-observatory) | Interactive 3D solar system explorer | [Explore](https://enfren.github.io/solar-system-observatory/) | 
+
 ## 🎮 Games
 
 | Game | What it is | Demo |
