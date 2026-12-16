@@ -14,6 +14,7 @@ I build fast real-time systems in C++, model with Python, and ship creative fron
 | Repo | What it is | Demo |
 | --- | --- | --- |
 | [solar-system-observatory](https://github.com/enfren/solar-system-observatory) | Interactive 3D solar system explorer | [Explore](https://enfren.github.io/solar-system-observatory/) |
+| [atp-simulator](https://github.com/enfren/atp-simulator) | Interactive ATP production pathway simulator | [Simulate](https://enfren.github.io/atp-simulator/) | 
 
 ## 🎮 Games
 
