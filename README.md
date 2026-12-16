@@ -22,6 +22,7 @@ I build fast real-time systems in C++, model with Python, and ship creative fron
 | --- | --- | --- |
 | [ghibli-memory](https://github.com/enfren/ghibli-memory) | Responsive memory game, Ghibli-inspired | [Play](https://enfren.github.io/ghibli-memory/) |
 | [space-dodger](https://github.com/enfren/space-dodger) | 2D dodge + shoot, Canvas | [Play](https://enfren.github.io/space-dodger/) |
+| [tower-defense](https://github.com/enfren/tower-defense) | Tower defense, Canvas | [Play](https://enfren.github.io/tower-defense/) |
 | [frogger](https://github.com/enfren/frogger) | Classic Frogger, Canvas | [Play](https://enfren.github.io/frogger/) |
 | [river-of-life](https://github.com/enfren/river-of-life) | Vertical-scroll roguelike, Canvas | [Play](https://enfren.github.io/river-of-life/) |
 | [tetris](https://github.com/enfren/tetris) | Classic Tetris, Canvas | [Play](https://enfren.github.io/tetris/) |
